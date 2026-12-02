@@ -1,5 +1,5 @@
 // 本文件由 scripts/generateStockData.mjs 自动生成，请勿手改。
-// 数据源: hithink-finance（同花顺金融数据服务），数据日期: 2026-11-30 收盘
+// 数据源: hithink-finance（同花顺金融数据服务），数据日期: 2026-12-02 收盘
 // 刻意不写入生成时间戳：数据无变化时保持零 diff，GitHub Actions 自动提交才不会每天空转。
 export type StockIndex = {
   name: string
@@ -86,7 +86,7 @@ export type DragonTigerItem = {
 }
 
 export const stockMeta = {
-  "updatedAt": "2026-11-30 收盘",
+  "updatedAt": "2026-12-02 收盘",
   "sourceMode": "hithink-finance（同花顺）真实行情",
   "trackedMarkets": 7,
   "watchlistSize": 10,
@@ -122,12 +122,10 @@ export const stockIndices: StockIndex[] = [
     "name": "上证指数",
     "symbol": "000001.SH",
     "region": "A股主板",
-    "value": "3,674.49",
-    "change": "+68.00",
-    "changePct": "+1.89%",
+    "value": "3,675.35",
+    "change": "+22.13",
+    "changePct": "+0.61%",
     "trend": [
-      3584.58,
-      3587.83,
       3577.62,
       3533.79,
       3538.95,
@@ -135,19 +133,19 @@ export const stockIndices: StockIndex[] = [
       3476.47,
       3476.88,
       3606.49,
-      3674.49
+      3674.49,
+      3653.22,
+      3674.89
     ]
   },
   {
     "name": "沪深300",
     "symbol": "000300.SH",
     "region": "核心资产",
-    "value": "4,114.32",
-    "change": "+51.26",
-    "changePct": "+1.26%",
+    "value": "4,084.65",
+    "change": "+2.38",
+    "changePct": "+0.06%",
     "trend": [
-      3976.46,
-      3983.77,
       3984.84,
       3954.57,
       3958.29,
@@ -155,19 +153,19 @@ export const stockIndices: StockIndex[] = [
       3898.24,
       3900.55,
       4063.06,
-      4114.32
+      4114.32,
+      4082.27,
+      4082.38
     ]
   },
   {
     "name": "中证500",
     "symbol": "000905.SH",
     "region": "中盘成长",
-    "value": "6,572.73",
-    "change": "+259.10",
-    "changePct": "+4.10%",
+    "value": "6,592.51",
+    "change": "+96.15",
+    "changePct": "+1.48%",
     "trend": [
-      6283.01,
-      6282.22,
       6251.96,
       6006.08,
       6128.99,
@@ -175,19 +173,19 @@ export const stockIndices: StockIndex[] = [
       5890.41,
       5863.34,
       6313.63,
-      6572.73
+      6572.73,
+      6496.36,
+      6586.18
     ]
   },
   {
     "name": "中证1000",
     "symbol": "000852.SH",
     "region": "小盘弹性",
-    "value": "6,265.01",
-    "change": "+282.10",
-    "changePct": "+4.72%",
+    "value": "6,301.89",
+    "change": "+106.45",
+    "changePct": "+1.72%",
     "trend": [
-      6092.39,
-      6052.82,
       5938.9,
       5648.63,
       5812.32,
@@ -195,19 +193,19 @@ export const stockIndices: StockIndex[] = [
       5541.55,
       5531.84,
       5982.91,
-      6265.01
+      6265.01,
+      6195.44,
+      6300.3
     ]
   },
   {
     "name": "创业板指",
     "symbol": "399006.SZ",
     "region": "成长风格",
-    "value": "2,542.18",
-    "change": "+98.22",
-    "changePct": "+4.02%",
+    "value": "2,490.97",
+    "change": "+21.88",
+    "changePct": "+0.89%",
     "trend": [
-      2292.204,
-      2311.621,
       2293.342,
       2212.127,
       2280.204,
@@ -215,19 +213,19 @@ export const stockIndices: StockIndex[] = [
       2183.584,
       2189.823,
       2443.964,
-      2542.182
+      2542.182,
+      2469.092,
+      2487.174
     ]
   },
   {
     "name": "科创50",
     "symbol": "000688.SH",
     "region": "硬科技",
-    "value": "1,422.00",
-    "change": "+75.75",
-    "changePct": "+5.63%",
+    "value": "1,408.25",
+    "change": "+36.57",
+    "changePct": "+2.67%",
     "trend": [
-      1221.19,
-      1247.99,
       1270.78,
       1231.09,
       1227.89,
@@ -235,19 +233,19 @@ export const stockIndices: StockIndex[] = [
       1186.14,
       1169.99,
       1346.25,
-      1422
+      1422,
+      1371.68,
+      1407.64
     ]
   },
   {
     "name": "深证成指",
     "symbol": "399001.SZ",
     "region": "深市主板",
-    "value": "11,153.74",
-    "change": "+339.72",
-    "changePct": "+3.14%",
+    "value": "11,086.69",
+    "change": "+85.23",
+    "changePct": "+0.77%",
     "trend": [
-      10638.524,
-      10659.412,
       10583.204,
       10256.389,
       10454.37,
@@ -255,7 +253,9 @@ export const stockIndices: StockIndex[] = [
       10086.355,
       10084.044,
       10814.019,
-      11153.736
+      11153.736,
+      11001.459,
+      11084.949
     ]
   }
 ]
@@ -265,56 +265,56 @@ export const watchlist: WatchItem[] = [
     "symbol": "510300",
     "name": "沪深300ETF",
     "category": "核心仓",
-    "price": "4.183",
-    "changePct": "+0.50%",
+    "price": "4.159",
+    "changePct": "0.00%",
     "note": "用于观察大盘核心资产，不等同于买入建议。"
   },
   {
     "symbol": "510500",
     "name": "中证500ETF",
     "category": "中盘",
-    "price": "6.595",
-    "changePct": "+2.98%",
+    "price": "6.629",
+    "changePct": "+1.39%",
     "note": "适合作为中盘景气和市场广度的观察锚。"
   },
   {
     "symbol": "512100",
     "name": "中证1000ETF",
     "category": "小盘",
-    "price": "2.548",
-    "changePct": "+3.41%",
+    "price": "2.566",
+    "changePct": "+1.66%",
     "note": "波动弹性高，50w 账户要限制仓位拥挤。"
   },
   {
     "symbol": "588000",
     "name": "科创50ETF",
     "category": "硬科技",
-    "price": "1.499",
-    "changePct": "+3.59%",
+    "price": "1.489",
+    "changePct": "+2.62%",
     "note": "关注半导体、AI、创新药等成长估值修复。"
   },
   {
     "symbol": "159915",
     "name": "创业板ETF",
     "category": "成长",
-    "price": "2.557",
-    "changePct": "+3.48%",
+    "price": "2.508",
+    "changePct": "+0.88%",
     "note": "和风险偏好、美债利率、成长股情绪联动更强。"
   },
   {
     "symbol": "512480",
     "name": "半导体ETF",
     "category": "行业主题",
-    "price": "0.843",
-    "changePct": "+10.05%",
+    "price": "0.860",
+    "changePct": "+2.75%",
     "note": "主题弹性大，适合监控成交额和拥挤度。"
   },
   {
     "symbol": "515880",
     "name": "通信ETF",
     "category": "AI链条",
-    "price": "0.457",
-    "changePct": "+8.55%",
+    "price": "0.454",
+    "changePct": "+3.42%",
     "note": "关注算力、光模块、运营商资本开支。"
   },
   {
@@ -322,23 +322,23 @@ export const watchlist: WatchItem[] = [
     "name": "银行ETF",
     "category": "红利/防御",
     "price": "0.902",
-    "changePct": "-1.20%",
+    "changePct": "-0.44%",
     "note": "适合观察高股息、防御风格和利率预期。"
   },
   {
     "symbol": "513180",
     "name": "恒生科技ETF",
     "category": "港股弹性",
-    "price": "0.458",
-    "changePct": "+0.88%",
+    "price": "0.444",
+    "changePct": "-0.45%",
     "note": "受港股流动性、美元利率和互联网监管预期影响。"
   },
   {
     "symbol": "159941",
     "name": "纳指ETF",
     "category": "海外映射",
-    "price": "1.600",
-    "changePct": "+1.85%",
+    "price": "1.590",
+    "changePct": "+0.19%",
     "note": "不作为 A 股替代，只看全球科技风险偏好。"
   }
 ]
@@ -346,37 +346,37 @@ export const watchlist: WatchItem[] = [
 export const sectorPulse: SectorPulse[] = [
   {
     "name": "半导体",
-    "changePct": "+7.56%",
+    "changePct": "+3.62%",
     "breadth": "n/a",
     "note": "高弹性行业，重点看成交额放大是否持续。（指数代码 881121.TI）"
   },
   {
     "name": "AI算力",
-    "changePct": "+5.65%",
+    "changePct": "+4.18%",
     "breadth": "n/a",
     "note": "东数西算(算力)概念指数，主题强时容易拥挤。（指数代码 885957.TI）"
   },
   {
     "name": "高股息",
-    "changePct": "+0.72%",
+    "changePct": "-0.22%",
     "breadth": "n/a",
     "note": "高股息精选概念，防御风格，和利率、避险偏好相关。（指数代码 886072.TI）"
   },
   {
     "name": "消费复苏",
-    "changePct": "+0.91%",
+    "changePct": "+2.67%",
     "breadth": "n/a",
     "note": "以白酒行业指数代表消费链条景气验证。（指数代码 881273.TI）"
   },
   {
     "name": "新能源",
-    "changePct": "+4.59%",
+    "changePct": "+1.94%",
     "breadth": "n/a",
     "note": "光伏概念指数，供给出清和价格周期是核心变量。（指数代码 885531.TI）"
   },
   {
     "name": "券商",
-    "changePct": "+0.08%",
+    "changePct": "-0.15%",
     "breadth": "n/a",
     "note": "证券行业指数，常作为风险偏好和成交额弹性的放大器。（指数代码 881157.TI）"
   }
@@ -385,261 +385,267 @@ export const sectorPulse: SectorPulse[] = [
 export const domesticFlows: DomesticFlow[] = [
   {
     "name": "两市成交额",
-    "value": "2.32万亿",
-    "state": "2.32万亿（沪+深）",
+    "value": "1.62万亿",
+    "state": "1.62万亿（沪+深）",
     "note": "沪市+深市成交额合计（hithink 指数快照口径），判断行情级别的第一层过滤器。"
   },
   {
     "name": "沪市成交额",
-    "value": "1.09万亿",
-    "state": "占两市 47.1%",
+    "value": "7438亿",
+    "state": "占两市 46.0%",
     "note": "沪市主板与科创板合计成交，观察权重与大盘活跃度。"
   },
   {
     "name": "深市成交额",
-    "value": "1.23万亿",
-    "state": "占两市 52.9%",
+    "value": "8744亿",
+    "state": "占两市 54.0%",
     "note": "深市主板与中小盘成交，观察成长与题材活跃度。"
   },
   {
     "name": "创业板成交额",
-    "value": "6556亿",
-    "state": "占深市 53.3%",
+    "value": "4357亿",
+    "state": "占深市 49.8%",
     "note": "成长风格成交占比，50w 账户重点关注 ETF 资金而不是短线热榜。"
   }
 ]
 
 export const stockBreadth = {
-  "tradeDate": "2026-11-30",
-  "limitUpCount": 228,
-  "limitBreakCount": 30,
+  "tradeDate": "2026-12-02",
+  "limitUpCount": 85,
+  "limitBreakCount": 28,
   "hotStockCount": 30
 }
 
 export const limitUpTop: LimitUpItem[] = [
   {
-    "ticker": "002371",
-    "name": "北方华创",
-    "price": "580.12",
-    "pct": "+10.00%",
-    "limitUpTime": "13:00",
-    "boards": "2连板",
-    "reason": "半导体设备+存储芯片+HBM设备+薄膜沉积",
-    "sealMoney": "1.0亿"
-  },
-  {
-    "ticker": "688627",
-    "name": "精智达",
-    "price": "249.79",
+    "ticker": "688801",
+    "name": "燧原科技-U",
+    "price": "472.69",
     "pct": "+20.00%",
-    "limitUpTime": "14:03",
-    "boards": "2连板",
-    "reason": "存储测试设备+HBM测试+股份回购",
-    "sealMoney": "0.3亿"
-  },
-  {
-    "ticker": "002916",
-    "name": "深南电路",
-    "price": "247.41",
-    "pct": "+10.00%",
-    "limitUpTime": "13:00",
-    "boards": "2连板",
-    "reason": "AI算力PCB+封装基板+算力订单饱满",
-    "sealMoney": "2.2亿"
+    "limitUpTime": "14:25",
+    "boards": "首板",
+    "reason": "",
+    "sealMoney": "6.1亿"
   },
   {
     "ticker": "601869",
     "name": "长飞光纤",
-    "price": "243.58",
+    "price": "282.81",
     "pct": "+10.00%",
-    "limitUpTime": "11:12",
-    "boards": "2连板",
-    "reason": "光通信+CPO+上证50调入",
-    "sealMoney": "2.2亿"
+    "limitUpTime": "13:12",
+    "boards": "首板",
+    "reason": "光纤+空芯光纤+供应偏紧+上证50调入",
+    "sealMoney": "4.0亿"
   },
   {
-    "ticker": "603986",
-    "name": "兆易创新",
-    "price": "239.07",
+    "ticker": "002916",
+    "name": "深南电路",
+    "price": "272.86",
     "pct": "+10.00%",
-    "limitUpTime": "13:01",
-    "boards": "2连板",
-    "reason": "存储芯片+人形机器人MCU+回购注销",
-    "sealMoney": "4.4亿"
+    "limitUpTime": "13:09",
+    "boards": "首板",
+    "reason": "AI算力PCB+封装基板+算力订单饱满",
+    "sealMoney": "3.2亿"
   },
   {
-    "ticker": "603893",
-    "name": "瑞芯微",
-    "price": "232.89",
+    "ticker": "002281",
+    "name": "光迅科技",
+    "price": "115.87",
     "pct": "+10.00%",
-    "limitUpTime": "11:05",
-    "boards": "2连板",
-    "reason": "端侧AI+机器人芯片+协处理器",
-    "sealMoney": "0.4亿"
+    "limitUpTime": "09:43",
+    "boards": "4连板",
+    "reason": "光模块+CPO+知识产权许可",
+    "sealMoney": "5.9亿"
   },
   {
-    "ticker": "603061",
-    "name": "金海通",
-    "price": "209.74",
+    "ticker": "688020",
+    "name": "方邦股份",
+    "price": "85.34",
+    "pct": "+19.99%",
+    "limitUpTime": "13:29",
+    "boards": "首板",
+    "reason": "可剥铜+覆铜板上游+先进封装+电磁屏蔽膜",
+    "sealMoney": "1.5亿"
+  },
+  {
+    "ticker": "000988",
+    "name": "华工科技",
+    "price": "79.11",
     "pct": "+10.00%",
-    "limitUpTime": "09:25",
-    "boards": "2连板",
-    "reason": "半导体设备+测试分选机+回购完成",
-    "sealMoney": "1.6亿"
+    "limitUpTime": "13:03",
+    "boards": "首板",
+    "reason": "光模块+CPO+算力装备",
+    "sealMoney": "5.9亿"
   },
   {
-    "ticker": "001309",
-    "name": "德明利",
-    "price": "190.77",
-    "pct": "+10.00%",
-    "limitUpTime": "11:29",
-    "boards": "2连板",
-    "reason": "企业级存储+存储芯片涨价+存储模组",
-    "sealMoney": "1.7亿"
-  },
-  {
-    "ticker": "688820",
-    "name": "盛合晶微",
-    "price": "145.58",
-    "pct": "+20.00%",
-    "limitUpTime": "14:47",
-    "boards": "2连板",
-    "reason": "先进封装+3DIC研发+半导体",
-    "sealMoney": "0.7亿"
-  },
-  {
-    "ticker": "603186",
-    "name": "华正新材",
-    "price": "137.78",
-    "pct": "+10.00%",
-    "limitUpTime": "09:31",
-    "boards": "2连板",
-    "reason": "高速覆铜板+AI服务器+CBF积层绝缘膜",
-    "sealMoney": "2.2亿"
-  },
-  {
-    "ticker": "688629",
-    "name": "华丰科技",
-    "price": "133.20",
-    "pct": "+20.00%",
+    "ticker": "688386",
+    "name": "泛亚微透",
+    "price": "61.66",
+    "pct": "+20.01%",
     "limitUpTime": "13:40",
-    "boards": "2连板",
-    "reason": "华为算力+算力连接+高速线模组",
+    "boards": "首板",
+    "reason": "人形机器人+电子皮肤+膜材料",
     "sealMoney": "1.0亿"
   },
   {
-    "ticker": "301550",
-    "name": "斯菱智驱",
-    "price": "130.20",
-    "pct": "+20.00%",
-    "limitUpTime": "14:42",
+    "ticker": "002947",
+    "name": "恒铭达",
+    "price": "53.08",
+    "pct": "+10.01%",
+    "limitUpTime": "13:09",
     "boards": "首板",
-    "reason": "人形机器人+拟收购银球科技+汽车轴承",
-    "sealMoney": "0.1亿"
+    "reason": "算力+氮化镓+精密零组件+华为概念",
+    "sealMoney": "1.4亿"
+  },
+  {
+    "ticker": "003007",
+    "name": "直真科技",
+    "price": "37.00",
+    "pct": "+9.99%",
+    "limitUpTime": "09:25",
+    "boards": "首板",
+    "reason": "算力租赁+华为昇腾+算力调度",
+    "sealMoney": "2.0亿"
+  },
+  {
+    "ticker": "002436",
+    "name": "兴森科技",
+    "price": "33.58",
+    "pct": "+9.99%",
+    "limitUpTime": "09:43",
+    "boards": "首板",
+    "reason": "封装基板+mSAP基板+PCB+定增受理",
+    "sealMoney": "4.2亿"
+  },
+  {
+    "ticker": "600498",
+    "name": "烽火通信",
+    "price": "32.44",
+    "pct": "+10.00%",
+    "limitUpTime": "13:20",
+    "boards": "首板",
+    "reason": "算力供应链+华为昇腾+光通信",
+    "sealMoney": "2.8亿"
+  },
+  {
+    "ticker": "603595",
+    "name": "东尼电子",
+    "price": "31.46",
+    "pct": "+10.00%",
+    "limitUpTime": "10:49",
+    "boards": "首板",
+    "reason": "碳化硅衬底+半导体材料+消费电子",
+    "sealMoney": "0.6亿"
   }
 ]
 
 export const limitBreakTop: LimitBreakItem[] = [
   {
-    "ticker": "688048",
-    "name": "长光华芯",
-    "price": "150.76",
-    "pct": "+19.99%",
-    "openTimes": 16,
-    "turnover": "32亿"
+    "ticker": "300369",
+    "name": "绿盟科技",
+    "price": "14.30",
+    "pct": "+17.13%",
+    "openTimes": 9,
+    "turnover": "30亿"
   },
   {
-    "ticker": "688630",
-    "name": "芯碁微装",
-    "price": "299.50",
-    "pct": "+19.25%",
-    "openTimes": 5,
-    "turnover": "43亿"
-  },
-  {
-    "ticker": "688165",
-    "name": "埃夫特",
-    "price": "17.05",
-    "pct": "+18.49%",
-    "openTimes": 3,
-    "turnover": "7亿"
-  },
-  {
-    "ticker": "300814",
-    "name": "中富电路",
-    "price": "103.50",
-    "pct": "+15.76%",
-    "openTimes": 1,
-    "turnover": "9亿"
-  },
-  {
-    "ticker": "300703",
-    "name": "创源股份",
-    "price": "19.53",
-    "pct": "+13.22%",
+    "ticker": "300053",
+    "name": "航宇微",
+    "price": "12.14",
+    "pct": "+16.73%",
     "openTimes": 1,
     "turnover": "10亿"
   },
   {
-    "ticker": "301516",
-    "name": "中远通",
-    "price": "15.39",
-    "pct": "+12.50%",
+    "ticker": "300102",
+    "name": "乾照光电",
+    "price": "15.99",
+    "pct": "+14.05%",
+    "openTimes": 1,
+    "turnover": "16亿"
+  },
+  {
+    "ticker": "603011",
+    "name": "合锻智能",
+    "price": "17.09",
+    "pct": "+9.62%",
+    "openTimes": 1,
+    "turnover": "8亿"
+  },
+  {
+    "ticker": "600094",
+    "name": "大名城",
+    "price": "5.04",
+    "pct": "+9.09%",
     "openTimes": 1,
     "turnover": "4亿"
   },
   {
-    "ticker": "002144",
-    "name": "宏达高科",
-    "price": "12.09",
-    "pct": "+10.01%",
-    "openTimes": 3,
-    "turnover": "6亿"
+    "ticker": "600356",
+    "name": "恒丰纸业",
+    "price": "9.50",
+    "pct": "+8.32%",
+    "openTimes": 1,
+    "turnover": "2亿"
   },
   {
-    "ticker": "002472",
-    "name": "双环传动",
-    "price": "42.14",
-    "pct": "+10.00%",
-    "openTimes": 7,
-    "turnover": "21亿"
+    "ticker": "002212",
+    "name": "天融信",
+    "price": "6.24",
+    "pct": "+7.96%",
+    "openTimes": 2,
+    "turnover": "11亿"
+  },
+  {
+    "ticker": "603633",
+    "name": "徕木股份",
+    "price": "6.15",
+    "pct": "+7.89%",
+    "openTimes": 1,
+    "turnover": "3亿"
   }
 ]
 
-export const ladderDate: string | null = "2026-11-30"
+export const ladderDate: string | null = "2026-12-02"
 
 export const ladderBoards: LadderBoard[] = [
   {
     "label": "2板",
-    "count": 132,
+    "count": 6,
     "names": [
-      "万通发展",
-      "万里石",
-      "三人行"
+      "中原环保",
+      "北矿科技",
+      "波导股份"
     ]
   },
   {
     "label": "3板",
-    "count": 10,
+    "count": 1,
     "names": [
-      "三佳科技",
-      "中嘉博创",
-      "中电鑫龙"
+      "黑芝麻"
     ]
   },
   {
     "label": "4板",
-    "count": 1,
+    "count": 2,
     "names": [
-      "证通电子"
+      "光迅科技",
+      "天创股份"
     ]
   },
   {
     "label": "5板",
     "count": 2,
     "names": [
-      "全筑股份",
-      "天圣制药"
+      "常山北明",
+      "拓维信息"
+    ]
+  },
+  {
+    "label": "6板",
+    "count": 1,
+    "names": [
+      "证通电子"
     ]
   }
 ]
@@ -649,70 +655,70 @@ export const hotStocks: RankItem[] = [
     "rank": 1,
     "ticker": "002242",
     "name": "九阳股份",
-    "heat": "9616462",
+    "heat": "8450263",
     "rankChange": 0
   },
   {
     "rank": 2,
     "ticker": "600410",
     "name": "华胜天成",
-    "heat": "4207142",
+    "heat": "7407593",
     "rankChange": 0
   },
   {
     "rank": 3,
     "ticker": "000158",
     "name": "常山北明",
-    "heat": "3979692",
+    "heat": "5720689",
     "rankChange": 0
   },
   {
     "rank": 4,
-    "ticker": "300308",
-    "name": "中际旭创",
-    "heat": "3847100",
+    "ticker": "002261",
+    "name": "拓维信息",
+    "heat": "5300920",
     "rankChange": 0
   },
   {
     "rank": 5,
-    "ticker": "300502",
-    "name": "新易盛",
-    "heat": "3650057",
+    "ticker": "002579",
+    "name": "中京电子",
+    "heat": "3334348",
     "rankChange": 0
   },
   {
     "rank": 6,
-    "ticker": "002384",
-    "name": "东山精密",
-    "heat": "3299624",
+    "ticker": "600839",
+    "name": "四川长虹",
+    "heat": "3116886",
     "rankChange": 0
   },
   {
     "rank": 7,
-    "ticker": "000530",
-    "name": "冰山冷热",
-    "heat": "3257980",
+    "ticker": "002197",
+    "name": "证通电子",
+    "heat": "3080840",
     "rankChange": 0
   },
   {
     "rank": 8,
-    "ticker": "688836",
-    "name": "宇树科技",
-    "heat": "3181961",
+    "ticker": "300502",
+    "name": "新易盛",
+    "heat": "2779715",
     "rankChange": 0
   },
   {
     "rank": 9,
-    "ticker": "600839",
-    "name": "四川长虹",
-    "heat": "2748457",
+    "ticker": "300308",
+    "name": "中际旭创",
+    "heat": "2715299",
     "rankChange": 0
   },
   {
     "rank": 10,
-    "ticker": "002579",
-    "name": "中京电子",
-    "heat": "2584143",
+    "ticker": "000530",
+    "name": "冰山冷热",
+    "heat": "2581914",
     "rankChange": 0
   }
 ]
@@ -720,197 +726,141 @@ export const hotStocks: RankItem[] = [
 export const skyrockets: RankItem[] = [
   {
     "rank": 1,
-    "ticker": "300663",
-    "name": "科蓝软件",
-    "heat": "15852.7",
+    "ticker": "002261",
+    "name": "拓维信息",
+    "heat": "325702.1",
     "rankChange": 0
   },
   {
     "rank": 2,
-    "ticker": "603030",
-    "name": "全筑股份",
-    "heat": "4626.2",
-    "rankChange": 1
+    "ticker": "300339",
+    "name": "润和软件",
+    "heat": "238065.9",
+    "rankChange": 7
   },
   {
     "rank": 3,
-    "ticker": "002771",
-    "name": "真视通",
-    "heat": "3063.9",
+    "ticker": "002197",
+    "name": "证通电子",
+    "heat": "123378.2",
     "rankChange": 0
   },
   {
     "rank": 4,
-    "ticker": "002081",
-    "name": "金螳螂",
-    "heat": "2491.0",
+    "ticker": "600410",
+    "name": "华胜天成",
+    "heat": "118575.6",
     "rankChange": 0
   },
   {
     "rank": 5,
-    "ticker": "002242",
-    "name": "九阳股份",
-    "heat": "1924.1",
-    "rankChange": 0
+    "ticker": "688629",
+    "name": "华丰科技",
+    "heat": "104212.9",
+    "rankChange": 4
   },
   {
     "rank": 6,
-    "ticker": "300115",
-    "name": "长盈精密",
-    "heat": "1593.2",
-    "rankChange": 0
+    "ticker": "300750",
+    "name": "宁德时代",
+    "heat": "101802.9",
+    "rankChange": 6
   },
   {
     "rank": 7,
-    "ticker": "002872",
-    "name": "天圣制药",
-    "heat": "1496.0",
+    "ticker": "000831",
+    "name": "中国稀土",
+    "heat": "101086.1",
     "rankChange": 1
   },
   {
     "rank": 8,
-    "ticker": "300607",
-    "name": "拓斯达",
-    "heat": "1230.4",
-    "rankChange": 0
+    "ticker": "600111",
+    "name": "北方稀土",
+    "heat": "86756.6",
+    "rankChange": 1
   },
   {
     "rank": 9,
-    "ticker": "000410",
-    "name": "沈阳机床",
-    "heat": "1219.5",
+    "ticker": "000158",
+    "name": "常山北明",
+    "heat": "86275.1",
     "rankChange": 0
   },
   {
     "rank": 10,
-    "ticker": "600715",
-    "name": "文投控股",
-    "heat": "1044.7",
-    "rankChange": 0
+    "ticker": "300541",
+    "name": "先进数通",
+    "heat": "83410.1",
+    "rankChange": 85
   }
 ]
 
 export const dragonTigerTop: DragonTigerItem[] = [
   {
-    "rank": 2,
-    "ticker": "000530",
-    "name": "冰山冷热",
-    "pct": "+3.43%",
-    "netValue": "-0.62亿",
-    "orgNet": "—",
-    "hotMoneyNet": "0.02亿",
+    "rank": 1,
+    "ticker": "002242",
+    "name": "九阳股份",
+    "pct": "-10.01%",
+    "netValue": "-1.40亿",
+    "orgNet": "-1.49亿",
+    "hotMoneyNet": "0.12亿",
     "concepts": [
-      "空气能热泵",
-      "冰雪产业",
-      "无人零售"
+      "智能家居",
+      "净水概念",
+      "绿色电力"
+    ]
+  },
+  {
+    "rank": 2,
+    "ticker": "600410",
+    "name": "华胜天成",
+    "pct": "+3.52%",
+    "netValue": "4.24亿",
+    "orgNet": "—",
+    "hotMoneyNet": "-0.77亿",
+    "concepts": [
+      "东数西算(算力)",
+      "云计算",
+      "网络安全"
     ]
   },
   {
     "rank": 4,
-    "ticker": "000158",
-    "name": "常山北明",
-    "pct": "+10.02%",
-    "netValue": "3.19亿",
-    "orgNet": "0.92亿",
-    "hotMoneyNet": "0.86亿",
+    "ticker": "000823",
+    "name": "超声电子",
+    "pct": "+9.98%",
+    "netValue": "4.59亿",
+    "orgNet": "1.71亿",
+    "hotMoneyNet": "1.94亿",
     "concepts": [
-      "华为昇腾",
-      "华为盘古",
-      "算力租赁"
+      "共封装光学(CPO)",
+      "PCB概念",
+      "MiniLED"
     ]
   },
   {
     "rank": 5,
-    "ticker": "600839",
-    "name": "四川长虹",
-    "pct": "+9.95%",
-    "netValue": "0.43亿",
+    "ticker": "000530",
+    "name": "冰山冷热",
+    "pct": "-10.01%",
+    "netValue": "0.49亿",
     "orgNet": "—",
-    "hotMoneyNet": "0.94亿",
+    "hotMoneyNet": "0.11亿",
     "concepts": [
-      "信创",
-      "华为欧拉",
-      "财税数字化"
+      "无人零售",
+      "空气能热泵",
+      "冰雪产业"
     ]
   },
   {
     "rank": 6,
-    "ticker": "002685",
-    "name": "华东重机",
-    "pct": "+7.13%",
-    "netValue": "0.09亿",
-    "orgNet": "—",
-    "hotMoneyNet": "0.06亿",
-    "concepts": [
-      "航运概念",
-      "信创",
-      "DeepSeek概念"
-    ]
-  },
-  {
-    "rank": 9,
-    "ticker": "002081",
-    "name": "金螳螂",
-    "pct": "+9.96%",
-    "netValue": "2.78亿",
-    "orgNet": "-0.07亿",
-    "hotMoneyNet": "0.68亿",
-    "concepts": [
-      "装配式建筑",
-      "新型城镇化",
-      "芯片概念"
-    ]
-  },
-  {
-    "rank": 11,
-    "ticker": "002086",
-    "name": "东方海洋",
-    "pct": "+4.61%",
-    "netValue": "1.41亿",
-    "orgNet": "0.31亿",
-    "hotMoneyNet": "-0.10亿",
-    "concepts": [
-      "幽门螺杆菌概念",
-      "预制菜",
-      "猴痘概念"
-    ]
-  },
-  {
-    "rank": 12,
-    "ticker": "002148",
-    "name": "北纬科技",
-    "pct": "+3.38%",
-    "netValue": "0.39亿",
-    "orgNet": "—",
-    "hotMoneyNet": "-0.06亿",
-    "concepts": [
-      "手机游戏",
-      "抖音概念(字节概念)",
-      "网络游戏"
-    ]
-  },
-  {
-    "rank": 17,
-    "ticker": "600715",
-    "name": "文投控股",
-    "pct": "+10.18%",
-    "netValue": "1.47亿",
-    "orgNet": "—",
-    "hotMoneyNet": "0.25亿",
-    "concepts": [
-      "手机游戏",
-      "网络游戏",
-      "短剧游戏"
-    ]
-  },
-  {
-    "rank": 18,
     "ticker": "002261",
     "name": "拓维信息",
-    "pct": "+10.02%",
-    "netValue": "6.12亿",
-    "orgNet": "1.97亿",
-    "hotMoneyNet": "0.71亿",
+    "pct": "+10.01%",
+    "netValue": "1.57亿",
+    "orgNet": "—",
+    "hotMoneyNet": "-0.32亿",
     "concepts": [
       "华为昇腾",
       "华为欧拉",
@@ -918,17 +868,73 @@ export const dragonTigerTop: DragonTigerItem[] = [
     ]
   },
   {
-    "rank": 22,
-    "ticker": "603960",
-    "name": "克来机电",
-    "pct": "+4.98%",
-    "netValue": "0.04亿",
-    "orgNet": "—",
-    "hotMoneyNet": "0.05亿",
+    "rank": 7,
+    "ticker": "600186",
+    "name": "莲花控股",
+    "pct": "+6.24%",
+    "netValue": "4.83亿",
+    "orgNet": "1.81亿",
+    "hotMoneyNet": "-1.55亿",
     "concepts": [
-      "汽车热管理",
-      "华为汽车",
-      "新型工业化"
+      "东数西算(算力)",
+      "AI智能体",
+      "算力租赁"
+    ]
+  },
+  {
+    "rank": 8,
+    "ticker": "002579",
+    "name": "中京电子",
+    "pct": "-3.27%",
+    "netValue": "-2.42亿",
+    "orgNet": "0.01亿",
+    "hotMoneyNet": "-4.33亿",
+    "concepts": [
+      "MiniLED",
+      "PCB概念",
+      "共封装光学(CPO)"
+    ]
+  },
+  {
+    "rank": 9,
+    "ticker": "002086",
+    "name": "东方海洋",
+    "pct": "-6.39%",
+    "netValue": "-1.26亿",
+    "orgNet": "-0.84亿",
+    "hotMoneyNet": "0.14亿",
+    "concepts": [
+      "幽门螺杆菌概念",
+      "猴痘概念",
+      "预制菜"
+    ]
+  },
+  {
+    "rank": 12,
+    "ticker": "002081",
+    "name": "金螳螂",
+    "pct": "+2.08%",
+    "netValue": "-1.18亿",
+    "orgNet": "0.15亿",
+    "hotMoneyNet": "-0.67亿",
+    "concepts": [
+      "装配式建筑",
+      "新型城镇化",
+      "芯片概念"
+    ]
+  },
+  {
+    "rank": 15,
+    "ticker": "002197",
+    "name": "证通电子",
+    "pct": "+9.95%",
+    "netValue": "0.39亿",
+    "orgNet": "—",
+    "hotMoneyNet": "0.09亿",
+    "concepts": [
+      "信创",
+      "云计算",
+      "算力租赁"
     ]
   }
 ]
