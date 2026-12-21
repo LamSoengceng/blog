@@ -20,7 +20,7 @@ export type XunjiDaySummary = {
   types: string[]
 }
 
-export const xunjiLastSyncedAt = "2026-12-21T08:21:24.876Z"
+export const xunjiLastSyncedAt = "2026-12-21T21:55:48.007Z"
 
 export const xunjiStaleDates: string[] = []
 
