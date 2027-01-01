@@ -585,7 +585,7 @@ export const limitBreakTop: LimitBreakItem[] = [
     "name": "江西铜业",
     "price": "31.28",
     "pct": "+9.56%",
-    "openTimes": 6,
+    "openTimes": 3,
     "turnover": "26亿"
   },
   {
@@ -634,144 +634,144 @@ export const hotStocks: RankItem[] = [
     "rank": 1,
     "ticker": "002212",
     "name": "天融信",
-    "heat": "5758734",
+    "heat": "5848320",
     "rankChange": 0
   },
   {
     "rank": 2,
-    "ticker": "002439",
-    "name": "启明星辰",
-    "heat": "5303219",
+    "ticker": "601360",
+    "name": "三六零",
+    "heat": "4609261",
     "rankChange": 0
   },
   {
     "rank": 3,
-    "ticker": "000888",
-    "name": "峨眉山A",
-    "heat": "4380974",
+    "ticker": "002268",
+    "name": "电科网安",
+    "heat": "4253489",
     "rankChange": 0
   },
   {
     "rank": 4,
-    "ticker": "002268",
-    "name": "电科网安",
-    "heat": "4337608",
+    "ticker": "002439",
+    "name": "启明星辰",
+    "heat": "3759773",
     "rankChange": 0
   },
   {
     "rank": 5,
-    "ticker": "002086",
-    "name": "东方海洋",
-    "heat": "3911172",
+    "ticker": "000158",
+    "name": "常山北明",
+    "heat": "3394387",
     "rankChange": 0
   },
   {
     "rank": 6,
-    "ticker": "601360",
-    "name": "三六零",
-    "heat": "3893249",
+    "ticker": "000938",
+    "name": "紫光股份",
+    "heat": "3197406",
     "rankChange": 0
   },
   {
     "rank": 7,
-    "ticker": "000158",
-    "name": "常山北明",
-    "heat": "3885117",
+    "ticker": "000573",
+    "name": "粤宏远A",
+    "heat": "2852197",
     "rankChange": 0
   },
   {
     "rank": 8,
     "ticker": "002242",
     "name": "九阳股份",
-    "heat": "3107710",
+    "heat": "2811756",
     "rankChange": 0
   },
   {
     "rank": 9,
-    "ticker": "002467",
-    "name": "二六三",
-    "heat": "2770747",
-    "rankChange": 1
+    "ticker": "002086",
+    "name": "东方海洋",
+    "heat": "2770393",
+    "rankChange": 0
   },
   {
     "rank": 10,
-    "ticker": "603906",
-    "name": "龙蟠科技",
-    "heat": "2764366",
-    "rankChange": -1
+    "ticker": "000888",
+    "name": "峨眉山A",
+    "heat": "2674296",
+    "rankChange": 0
   }
 ]
 
 export const skyrockets: RankItem[] = [
   {
     "rank": 1,
-    "ticker": "601360",
-    "name": "三六零",
-    "heat": "38774.9",
-    "rankChange": 0
+    "ticker": "002472",
+    "name": "双环传动",
+    "heat": "60948.6",
+    "rankChange": 6
   },
   {
     "rank": 2,
-    "ticker": "000158",
-    "name": "常山北明",
-    "heat": "37402.9",
-    "rankChange": 0
+    "ticker": "002594",
+    "name": "比亚迪",
+    "heat": "59022.3",
+    "rankChange": 6
   },
   {
     "rank": 3,
-    "ticker": "000938",
-    "name": "紫光股份",
-    "heat": "32649.8",
-    "rankChange": 0
+    "ticker": "002050",
+    "name": "三花智控",
+    "heat": "51289.6",
+    "rankChange": 4
   },
   {
     "rank": 4,
-    "ticker": "300017",
-    "name": "网宿科技",
-    "heat": "32504.6",
-    "rankChange": 0
+    "ticker": "600198",
+    "name": "大唐电信",
+    "heat": "42894.3",
+    "rankChange": 3
   },
   {
     "rank": 5,
-    "ticker": "601899",
-    "name": "紫金矿业",
-    "heat": "24030.7",
-    "rankChange": 0
+    "ticker": "601689",
+    "name": "拓普集团",
+    "heat": "40384.9",
+    "rankChange": 6
   },
   {
     "rank": 6,
-    "ticker": "603993",
-    "name": "洛阳钼业",
-    "heat": "23819.9",
-    "rankChange": 1
+    "ticker": "688017",
+    "name": "绿的谐波",
+    "heat": "37599.6",
+    "rankChange": 6
   },
   {
     "rank": 7,
-    "ticker": "300454",
-    "name": "深信服",
-    "heat": "21875.0",
-    "rankChange": 1
+    "ticker": "603009",
+    "name": "北特科技",
+    "heat": "32543.9",
+    "rankChange": 5
   },
   {
     "rank": 8,
-    "ticker": "301698",
-    "name": "宇隆科技",
-    "heat": "21549.2",
-    "rankChange": 1
+    "ticker": "603257",
+    "name": "中国瑞林",
+    "heat": "32479.4",
+    "rankChange": 110
   },
   {
     "rank": 9,
-    "ticker": "600362",
-    "name": "江西铜业",
-    "heat": "18415.5",
-    "rankChange": 1
+    "ticker": "002979",
+    "name": "雷赛智能",
+    "heat": "30921.3",
+    "rankChange": 23
   },
   {
     "rank": 10,
-    "ticker": "000573",
-    "name": "粤宏远A",
-    "heat": "17873.2",
-    "rankChange": 0
+    "ticker": "603667",
+    "name": "五洲新春",
+    "heat": "29956.7",
+    "rankChange": 4
   }
 ]
 
@@ -785,9 +785,9 @@ export const dragonTigerTop: DragonTigerItem[] = [
     "orgNet": "-0.81亿",
     "hotMoneyNet": "-0.38亿",
     "concepts": [
-      "华为鲲鹏",
+      "财税数字化",
       "EDR概念",
-      "财税数字化"
+      "华为鲲鹏"
     ]
   },
   {
@@ -805,7 +805,21 @@ export const dragonTigerTop: DragonTigerItem[] = [
     ]
   },
   {
-    "rank": 4,
+    "rank": 3,
+    "ticker": "002439",
+    "name": "启明星辰",
+    "pct": "+7.14%",
+    "netValue": "-4.01亿",
+    "orgNet": "0.37亿",
+    "hotMoneyNet": "-1.50亿",
+    "concepts": [
+      "数据安全",
+      "华为欧拉",
+      "华为鲲鹏"
+    ]
+  },
+  {
+    "rank": 5,
     "ticker": "002086",
     "name": "东方海洋",
     "pct": "-9.98%",
@@ -814,40 +828,12 @@ export const dragonTigerTop: DragonTigerItem[] = [
     "hotMoneyNet": "0.07亿",
     "concepts": [
       "幽门螺杆菌概念",
-      "预制菜",
-      "猴痘概念"
-    ]
-  },
-  {
-    "rank": 6,
-    "ticker": "002439",
-    "name": "启明星辰",
-    "pct": "+7.14%",
-    "netValue": "-4.01亿",
-    "orgNet": "0.37亿",
-    "hotMoneyNet": "-1.50亿",
-    "concepts": [
-      "华为欧拉",
-      "数据安全",
-      "华为鲲鹏"
+      "猴痘概念",
+      "预制菜"
     ]
   },
   {
     "rank": 9,
-    "ticker": "000938",
-    "name": "紫光股份",
-    "pct": "+10.02%",
-    "netValue": "10.29亿",
-    "orgNet": "3.13亿",
-    "hotMoneyNet": "1.93亿",
-    "concepts": [
-      "WiFi 6",
-      "液冷服务器",
-      "中国AI 50"
-    ]
-  },
-  {
-    "rank": 10,
     "ticker": "002242",
     "name": "九阳股份",
     "pct": "-7.00%",
@@ -861,21 +847,7 @@ export const dragonTigerTop: DragonTigerItem[] = [
     ]
   },
   {
-    "rank": 11,
-    "ticker": "603906",
-    "name": "龙蟠科技",
-    "pct": "+1.23%",
-    "netValue": "-0.50亿",
-    "orgNet": "—",
-    "hotMoneyNet": "-0.06亿",
-    "concepts": [
-      "动力电池回收",
-      "固态电池",
-      "钠离子电池"
-    ]
-  },
-  {
-    "rank": 12,
+    "rank": 10,
     "ticker": "002467",
     "name": "二六三",
     "pct": "-1.29%",
@@ -889,6 +861,48 @@ export const dragonTigerTop: DragonTigerItem[] = [
     ]
   },
   {
+    "rank": 11,
+    "ticker": "000938",
+    "name": "紫光股份",
+    "pct": "+10.02%",
+    "netValue": "10.29亿",
+    "orgNet": "3.13亿",
+    "hotMoneyNet": "1.93亿",
+    "concepts": [
+      "WiFi 6",
+      "中国AI 50",
+      "液冷服务器"
+    ]
+  },
+  {
+    "rank": 12,
+    "ticker": "603906",
+    "name": "龙蟠科技",
+    "pct": "+1.23%",
+    "netValue": "-0.50亿",
+    "orgNet": "—",
+    "hotMoneyNet": "-0.06亿",
+    "concepts": [
+      "动力电池回收",
+      "固态电池",
+      "钠离子电池"
+    ]
+  },
+  {
+    "rank": 13,
+    "ticker": "603232",
+    "name": "格尔软件",
+    "pct": "+9.99%",
+    "netValue": "1.75亿",
+    "orgNet": "—",
+    "hotMoneyNet": "1.02亿",
+    "concepts": [
+      "华为鲲鹏",
+      "电子身份证",
+      "数据安全"
+    ]
+  },
+  {
     "rank": 15,
     "ticker": "002474",
     "name": "榕基软件",
@@ -897,22 +911,8 @@ export const dragonTigerTop: DragonTigerItem[] = [
     "orgNet": "—",
     "hotMoneyNet": "-0.66亿",
     "concepts": [
-      "华为鲲鹏",
       "云办公",
-      "Web3.0"
-    ]
-  },
-  {
-    "rank": 19,
-    "ticker": "603232",
-    "name": "格尔软件",
-    "pct": "+9.99%",
-    "netValue": "1.75亿",
-    "orgNet": "—",
-    "hotMoneyNet": "1.02亿",
-    "concepts": [
-      "电子身份证",
-      "数据安全",
+      "Web3.0",
       "华为鲲鹏"
     ]
   }
